@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Decorator_Pattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+255ec431e7aa6942752eb4d528ec523d0b55a9b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Decorator_Pattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Decorator_Pattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\bin\Debug\net8.0\Decorator_Pattern.exe
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\bin\Debug\net8.0\Decorator_Pattern.deps.json
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\bin\Debug\net8.0\Decorator_Pattern.runtimeconfig.json
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\bin\Debug\net8.0\Decorator_Pattern.dll
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\bin\Debug\net8.0\Decorator_Pattern.pdb
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.AssemblyInfoInputs.cache
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.AssemblyInfo.cs
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.csproj.CoreCompileInputs.cache
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.sourcelink.json
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.dll
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\refint\Decorator_Pattern.dll
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.pdb
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\Decorator_Pattern.genruntimeconfig.cache
+D:\Github\GitHub\C#\Learn Pattern\Decorator_Pattern\Decorator_Pattern\obj\Debug\net8.0\ref\Decorator_Pattern.dll
